@@ -25,7 +25,7 @@ Python, SQL (SQLite), pandas, NumPy, matplotlib, seaborn
 ## Screenshots
 
 ### Churn by plan type
-![churn](churn.png)
+![churn_](churn_.png)
 
 ### Churn by state
 ![churn_finding](churn_finding.png)
