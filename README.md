@@ -24,8 +24,8 @@ Python, SQL (SQLite), pandas, NumPy, matplotlib, seaborn
 
 ## Screenshots
 
-### Churn by plan type
+### Churn rate by country
 ![churn_](churn_.png)
 
-### Churn by state
+### Monthly churn trend
 ![churn_finding](churn_finding.png)
