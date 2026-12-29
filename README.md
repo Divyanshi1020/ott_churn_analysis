@@ -21,3 +21,11 @@ Python, SQL (SQLite), pandas, NumPy, matplotlib, seaborn
 - Most churned customers were on the Basic plan
 - Karnataka was the most affected state, and September 2024 the worst month
 - Churn cost about 19% of monthly revenue
+
+## Screenshots
+
+### Churn by plan type
+![churn](churn.png)
+
+### Churn by state
+![churn_finding](churn_finding.png)
